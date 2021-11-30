@@ -34,13 +34,13 @@
 	
 **f.e21.FWscHIST.ne30_L32_cam6_3_019_plus_CESM2_2_newscience.001.hf**
 	
-Same as f.e21.FWscHIST.ne30_L32_cam6_3_019_plus_CESM2.2.001.hf but with: 
+> Same as f.e21.FWscHIST.ne30_L32_cam6_3_019_plus_CESM2.2.001.hf but with: 
 
-> water_species_in_air = 'Q'
+> + water_species_in_air = 'Q'
 
-> se_lcp_moist = .false.
+> + se_lcp_moist = .false.
 
-> se_phys_dyn_cp         = 0
+> + se_phys_dyn_cp         = 0
 
 **f.e21.FWscHIST.ne30_L48_BL10_cam6_3_019_plus_CESM2.2.001_zm2_dt900.hf**
 	
