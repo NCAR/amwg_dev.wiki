@@ -8,6 +8,14 @@
 **f.e21.FWscHIST.ne30_L48_BL10_cam6_3_019_plus_CESM2.2.001_zm2_PPM.hf**
 > Same as f.e21.FWscHIST.ne30_L48_BL10_cam6_3_019_plus_CESM2.2.001_zm2.hf
 >
+> PPM mods
 >
+> Problem with buggy tag
 
+**f.e21.FWscHIST.ne30_L48_BL10_cam6_3_019_plus_CESM2.2.001_zm2.hf**
+> Same as f.e21.FWscHIST.ne30_L48_BL10_cam6_3_019_plus_CESM2.2.001_zm2.hf
+>
+> phys_dyn_cp = 1->0 
+>
+> Assessment of buggy tag. 
 
